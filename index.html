@@ -59,6 +59,7 @@ const pname=p=>(D.brands.find(b=>b.id===p.brand)?.name||'?')+' '+p.name;
 
 function makeOffs(){
 const off={},load={};
+  for(const e of D.employees){const ps=mine(e.id,'primary');if(ps.length&&ps.every(p=>p.rule==='noSunPH'))off[e.id]=0}
 const order=[...D.employees].sort((a,b)=>mine(b.id,'primary').length-mine(a.id,'primary').length);
 for(const e of order){const ps=mine(e.id,'primary');
 if(ps.length&&ps.every(p=>p.rule==='noSunPH')){off[e.id]=0;continue}
