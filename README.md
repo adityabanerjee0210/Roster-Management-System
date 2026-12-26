@@ -40,4 +40,4 @@ I'd add a shared database, user roles and a stronger scheduling solver such as O
 I'd start with automated tests, then add shift timings, a shared backend and pod-lead approval.
 
 ## Limitations
-The scheduler takes one choice at a time, so it can miss a better solution. It has no shift timings, approval step, separate availability settings or cross-month check for consecutive working days. Data isn't shared between users. Known bug: A primary and backup can both get Sunday off, leaving Kettle and Willow uncovered on Sundays. The app flags this and blocks publishing.
+The scheduler takes one choice at a time, so it can miss a better solution. It has no shift timings, approval step, separate availability settings or cross-month check for consecutive working days. Data isn't shared between users.
